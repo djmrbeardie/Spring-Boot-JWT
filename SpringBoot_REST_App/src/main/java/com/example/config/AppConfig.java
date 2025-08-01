@@ -25,7 +25,7 @@ public class AppConfig {
 				.roles("ADMIN")
 				.build();
 		
-		return new InMemoryUserDetailsManager(user, user2);
+		return new InMemoryUserDetailsManager(user, user2); // For InMemory Authentication
 	}
 	
 	@Bean

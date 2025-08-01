@@ -13,5 +13,6 @@ public class UserController {
 	@GetMapping("/current-user")
 	public String getLoggedInUser(Principal principal) {
 		return principal.getName();
+		
 	}
 }
