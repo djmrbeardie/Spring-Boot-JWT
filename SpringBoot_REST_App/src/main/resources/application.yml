@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: SpringBoot_REST_App
+  datasource:
+    username: sa
+    password: sql@123
+    url: jdbc:sqlserver://localhost:1433;databaseName=SpringBoot_DB;encrypt=true;trustServerCertificate=true
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  jpa:
+    hibernate:
+      ddl-auto: update  # or "validate" or "create" depending on your use-case
+    show-sql: true
+#For setting user and password for spring security. 
+#  security:
+#    user:
+#      name: user
+#      password: user
+    
